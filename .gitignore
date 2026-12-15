@@ -1,17 +1,12 @@
-<<<<<<< HEAD
 .env
-.venv/
-.cache/
-__pycache__/
-.pytest_cache/
-.ruff_cache/
-=======
 .venv/
 venv/
+.cache/
 __pycache__/
 *.pyc
-.env
+.pytest_cache/
+.ruff_cache/
+
 # Keep sealed labels out of shared Git repositories:
 data/raw/all_claims_with_labels.csv
 data/sealed_test/ground_truth_PRIVATE_DO_NOT_SHARE.csv
->>>>>>> origin/member1-dataset-api
