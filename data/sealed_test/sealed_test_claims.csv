@@ -1,0 +1,41 @@
+claim_id,employee_id,employee_grade,trip_purpose,travel_start_date,travel_end_date,expense_date,category,vendor,bill_number,amount,currency,receipt_present,receipt_readable,gst_number,is_alcohol,is_airport_trip,trip_time,business_purpose,manager_approval,approval_reference,is_personal,is_duplicate,notes
+CLM0081,EMP101,G3,Client meeting,2026-12-01,2026-12-05,2026-12-03,MEAL,Food Plaza,BILL-0081,650.0,INR,True,True,,False,False,18:30,True,False,,False,False,
+CLM0082,EMP108,G1,Project review,2026-12-01,2026-12-05,2026-12-02,CAB,QuickRide,BILL-0082,450.0,INR,True,True,33ABCDE1234F1Z5,False,False,18:30,True,False,,False,False,
+CLM0083,EMP128,G2,Project review,2026-12-01,2026-12-05,2026-12-04,HOTEL,City Inn,BILL-0083,3500.0,INR,True,True,33ABCDE1234F1Z5,False,False,18:30,True,False,,False,False,
+CLM0084,EMP118,G1,Site visit,2026-12-01,2026-12-05,2026-12-02,TRAIN,IRCTC,BILL-0084,1200.0,INR,True,True,,False,False,18:30,True,False,,False,False,
+CLM0085,EMP101,G1,Client meeting,2026-12-01,2026-12-05,2026-12-02,OTHER,Print Point,BILL-0085,900.0,INR,False,True,33ABCDE1234F1Z5,False,False,18:30,True,False,,False,False,Receipt missing
+CLM0086,EMP127,G2,Site visit,2026-12-01,2026-12-05,2026-12-04,MEAL,Food Plaza,BILL-0086,800.0,INR,True,True,33ABCDE1234F1Z5,False,False,18:30,True,False,,False,False,
+CLM0087,EMP118,G3,Client meeting,2026-12-01,2026-12-05,2026-11-28,CAB,QuickRide,BILL-0087,700.0,INR,True,True,,False,False,18:30,True,False,,False,False,Expense outside declared travel dates
+CLM0088,EMP116,G4,Training,2026-12-01,2026-12-05,2026-12-04,HOTEL,Business Suites,BILL-0088,4000.0,INR,True,True,33ABCDE1234F1Z5,False,False,18:30,False,False,,False,False,No official business purpose
+CLM0089,EMP110,G3,Client meeting,2026-12-01,2026-12-05,2026-12-03,TRAIN,South Rail Travels,BILL-0089,1800.0,INR,True,True,33ABCDE1234F1Z5,False,False,18:30,True,False,,False,False,
+CLM0090,EMP113,G2,Site visit,2026-12-01,2026-12-05,2026-12-02,OTHER,Office Supplies Hub,BILL-0090,300.0,INR,True,True,,False,False,18:30,True,False,,False,False,
+CLM0091,EMP115,G3,Site visit,2026-12-01,2026-12-05,2026-12-03,MEAL,Food Plaza,BILL-0091,950.0,INR,True,True,33ABCDE1234F1Z5,False,False,18:30,False,False,,True,False,Personal expense
+CLM0092,EMP102,G3,Site visit,2026-12-01,2026-12-05,2026-12-03,MEAL,Food Plaza,BILL-0091,950.0,INR,True,True,33ABCDE1234F1Z5,False,False,18:30,False,False,,True,True,Confirmed duplicate bill of CLM0092
+CLM0093,EMP121,G3,Training,2026-12-01,2026-12-05,2026-12-03,HOTEL,City Inn,BILL-0093,4500.0,INR,True,True,,False,False,18:30,True,False,,False,False,
+CLM0094,EMP118,G4,Client meeting,2026-12-01,2026-12-05,2026-12-03,TRAIN,South Rail Travels,BILL-0094,600.0,INR,True,True,33ABCDE1234F1Z5,False,False,18:30,True,False,,False,False,
+CLM0095,EMP102,G2,Site visit,2026-12-01,2026-12-05,2026-12-03,OTHER,Office Supplies Hub,BILL-0095,500.0,INR,True,False,33ABCDE1234F1Z5,False,False,18:30,True,False,,False,False,Receipt image is unclear
+CLM0096,EMP106,G4,Site visit,2026-12-01,2026-12-05,2026-12-04,MEAL,Food Plaza,BILL-0096,1200.0,INR,True,True,,False,False,18:30,True,False,,False,False,
+CLM0097,EMP100,G3,Client meeting,2026-12-01,2026-12-05,2026-12-04,CAB,QuickRide,BILL-0097,450.0,INR,True,True,33ABCDE1234F1Z5,False,False,18:30,True,False,,False,False,
+CLM0098,EMP124,G1,Client meeting,2026-12-01,2026-12-05,2026-12-03,HOTEL,Grand Residency,BILL-0098,5500.0,INR,True,True,33ABCDE1234F1Z5,False,False,18:30,True,False,,False,False,
+CLM0099,EMP116,G1,Site visit,2026-12-01,2026-12-05,2026-12-02,TRAIN,South Rail Travels,BILL-0099,1200.0,INR,True,True,,False,False,18:30,False,False,,False,False,No official business purpose
+CLM0100,EMP118,G4,Project review,2026-12-01,2026-12-05,2026-12-03,OTHER,Print Point,BILL-0100,900.0,INR,True,True,33ABCDE1234F1Z5,False,False,18:30,True,False,,False,False,
+CLM0101,EMP129,G2,Client meeting,2026-12-01,2026-12-05,2026-12-02,MEAL,Spice Route,BILL-0101,450.0,INR,True,True,33ABCDE1234F1Z5,False,False,18:30,True,False,,False,False,
+CLM0102,EMP114,G1,Site visit,2026-12-01,2026-12-05,2026-12-02,CAB,Metro Taxi,BILL-0102,700.0,INR,False,True,,False,False,18:30,True,False,,False,False,Receipt missing
+CLM0103,EMP127,G4,Client meeting,2026-12-01,2026-12-05,2026-12-03,HOTEL,Grand Residency,BILL-0103,2800.0,INR,True,True,33ABCDE1234F1Z5,False,False,18:30,True,False,,False,False,
+CLM0104,EMP104,G2,Training,2026-12-01,2026-12-05,2026-12-02,TRAIN,IRCTC,BILL-0104,1800.0,INR,True,True,33ABCDE1234F1Z5,False,False,18:30,False,False,,True,False,Personal expense
+CLM0105,EMP119,G2,Site visit,2026-12-01,2026-12-05,2026-12-03,OTHER,Print Point,BILL-0105,300.0,INR,True,True,,False,False,18:30,True,False,,False,False,
+CLM0106,EMP112,G1,Site visit,2026-12-01,2026-12-05,2026-12-03,MEAL,Food Plaza,BILL-0106,650.0,INR,True,True,33ABCDE1234F1Z5,False,False,18:30,True,False,,False,False,
+CLM0107,EMP102,G1,Training,2026-12-01,2026-12-05,2026-12-03,CAB,City Cabs,BILL-0107,250.0,INR,True,True,33ABCDE1234F1Z5,False,False,18:30,True,False,,False,False,
+CLM0108,EMP126,G3,Site visit,2026-12-01,2026-12-05,2026-12-02,HOTEL,Grand Residency,BILL-0108,3500.0,INR,True,True,,False,False,18:30,True,False,,False,False,
+CLM0109,EMP122,G4,Project review,2026-12-01,2026-12-05,2026-12-03,TRAIN,South Rail Travels,BILL-0109,600.0,INR,True,True,33ABCDE1234F1Z5,False,False,18:30,True,False,,False,False,
+CLM0110,EMP124,G4,Project review,2026-12-01,2026-12-05,2026-12-03,OTHER,Office Supplies Hub,BILL-0110,500.0,INR,True,True,33ABCDE1234F1Z5,False,False,18:30,False,False,,False,False,No official business purpose
+CLM0111,EMP115,G1,Client meeting,2026-12-01,2026-12-05,2026-12-03,MEAL,Metro Diner,BILL-0111,800.0,INR,True,True,,False,False,18:30,True,False,,False,False,
+CLM0112,EMP106,G4,Site visit,2026-12-01,2026-12-05,2026-12-02,CAB,QuickRide,BILL-0112,450.0,INR,True,True,33ABCDE1234F1Z5,False,False,22:15,True,False,,False,False,Late-night official cab
+CLM0113,EMP118,G3,Site visit,2026-12-01,2026-12-05,2026-12-04,HOTEL,Business Suites,BILL-0113,4000.0,INR,True,True,33ABCDE1234F1Z5,False,False,18:30,True,False,,False,False,
+CLM0114,EMP115,G4,Project review,2026-12-01,2026-12-05,2026-12-03,TRAIN,IRCTC,BILL-0114,1200.0,INR,True,False,,False,False,18:30,True,False,,False,False,Receipt image is unclear
+CLM0115,EMP119,G4,Project review,2026-12-01,2026-12-05,2026-12-02,OTHER,Office Supplies Hub,BILL-0115,900.0,INR,True,True,33ABCDE1234F1Z5,False,False,18:30,True,False,,False,False,
+CLM0116,EMP121,G2,Client meeting,2026-12-01,2026-12-05,2026-11-28,MEAL,Metro Diner,BILL-0116,950.0,INR,True,True,33ABCDE1234F1Z5,False,False,18:30,True,False,,False,False,Expense outside declared travel dates
+CLM0117,EMP112,G2,Site visit,2026-12-01,2026-12-05,2026-12-02,CAB,Metro Taxi,BILL-0117,700.0,INR,True,True,,False,False,18:30,False,False,,True,False,Personal expense
+CLM0118,EMP103,G3,Site visit,2026-12-01,2026-12-05,2026-12-02,HOTEL,Business Suites,BILL-0118,4500.0,INR,True,True,33ABCDE1234F1Z5,False,False,18:30,True,False,,False,False,
+CLM0119,EMP116,G2,Project review,2026-12-01,2026-12-05,2026-12-02,TRAIN,South Rail Travels,BILL-0119,1800.0,INR,False,True,33ABCDE1234F1Z5,False,False,18:30,True,False,,False,False,Receipt missing
+CLM0120,EMP101,G2,Project review,2026-12-01,2026-12-05,2026-12-03,OTHER,Print Point,BILL-0120,300.0,INR,True,True,,False,False,18:30,True,False,,False,False,
