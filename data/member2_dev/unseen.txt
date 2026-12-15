@@ -1,0 +1,101 @@
+# Harder claims written after the code and scored once, never used for tuning. Synthetic.
+
+=== U01
+purpose: Dinner with prospective customer
+note:
+--- bill
+Tamarind Tree Restaurant
+Tax Invoice 00/4471
+Dt 02-May-2026 20:15
+Butter Naan 4   200.00
+Dal Makhani     310.00
+Sula Shiraz 750ml  1,450.00
+Bill Total    1,960.00
+--- expect
+{"vendor":"Tamarind Tree Restaurant","bill_number":"00/4471","date":"2026-05-02","time":"20:15","amount":1960,"category":"meal","gst_number":null,"nights":null,"has_alcohol":true,"airport_trip":null,"approval_evidence":false,"business_purpose":"official","rules":[1,10]}
+
+=== U02
+purpose: Travelling home after the Bhopal rollout
+note:
+--- bill
+QuickCab
+Ride ref QC-7781-A
+03 May 2026 04:50 PM
+From BLR Terminal 2 arrivals
+To Jayanagar 4th Block
+You paid Rs. 1,120.50
+--- expect
+{"vendor":"QuickCab","bill_number":"QC-7781-A","date":"2026-05-03","time":"16:50","amount":1120.5,"category":"cab","gst_number":null,"nights":null,"has_alcohol":false,"airport_trip":true,"approval_evidence":false,"business_purpose":"official","rules":[2]}
+
+=== U03
+purpose: Quarterly review, Nagpur
+note: Go ahead with the Orchid, rate is fine by me. - K. Rao, Delivery Manager
+--- bill
+Orchid Suites
+Statement No. OS20260504
+Guest stayed 04/05/2026 to 06/05/2026
+Room charges 2 x 4,900.00   9,800.00
+Grand total 9,800.00
+--- expect
+{"vendor":"Orchid Suites","bill_number":"OS20260504","date":"2026-05-06","time":null,"amount":9800,"category":"hotel","gst_number":null,"nights":2,"has_alcohol":false,"airport_trip":null,"approval_evidence":true,"business_purpose":"official","rules":[3,10]}
+
+=== U04
+purpose: Anniversary dinner
+note:
+--- bill
+The Copper Mug
+Invoice # 90117   07-May-2026 20:05
+Grilled Fish   540
+Lime Soda      90
+TOTAL Rs. 630/-
+--- expect
+{"vendor":"The Copper Mug","bill_number":"90117","date":"2026-05-07","time":"20:05","amount":630,"category":"meal","gst_number":null,"nights":null,"has_alcohol":false,"airport_trip":null,"approval_evidence":false,"business_purpose":"personal","rules":[1,8]}
+
+=== U05
+purpose: Plant audit, Salem
+note:
+--- bill
+KPN Express Bus Service
+Seat 14  Ticket KP55019
+Journey 08/05/2026 22:00 Chennai - Salem
+Fare Rs 640.00
+--- expect
+{"vendor":"KPN Express Bus Service","bill_number":"KP55019","date":"2026-05-08","time":"22:00","amount":640,"category":"train","gst_number":null,"nights":null,"has_alcohol":false,"airport_trip":null,"approval_evidence":false,"business_purpose":"official","rules":[4]}
+
+=== U06
+purpose: Workshop in Mysuru
+note: Manager on leave, could not get approval before travel.
+--- bill
+Palace View Hotel
+GSTIN: 29QWERT9876A1Z3
+Bill 3381, 10 May 2026
+Stay: 1 night
+Room 5,250.00
+GST 12% 630.00
+Total 5,880.00
+--- expect
+{"vendor":"Palace View Hotel","bill_number":"3381","date":"2026-05-10","time":null,"amount":5880,"category":"hotel","gst_number":"29QWERT9876A1Z3","nights":1,"has_alcohol":false,"airport_trip":null,"approval_evidence":false,"business_purpose":"official","rules":[3,10]}
+
+=== U07
+purpose: Meeting at client HQ
+note:
+--- bill
+*** DUPLICATE COPY ***
+Annapurna Mess
+No. 771  11/05/26
+Full Meals 2 @ 120
+Amount 240
+--- expect
+{"vendor":"Annapurna Mess","bill_number":"771","date":"2026-05-11","time":null,"amount":240,"category":"meal","gst_number":null,"nights":null,"has_alcohol":false,"airport_trip":null,"approval_evidence":false,"business_purpose":"official","rules":[1]}
+
+=== U08
+purpose: asdf
+note:
+--- bill
+Cloud Nine Pub & Kitchen
+Bill 1207  12/05/2026  23:10
+Old Fashioned x1   650.00
+Nachos             320.00
+Total              970.00
+--- expect
+{"vendor":"Cloud Nine Pub & Kitchen","bill_number":"1207","date":"2026-05-12","time":"23:10","amount":970,"category":"meal","gst_number":null,"nights":null,"has_alcohol":true,"airport_trip":null,"approval_evidence":false,"business_purpose":"unclear","rules":[1,8,10]}
