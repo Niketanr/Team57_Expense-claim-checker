@@ -454,6 +454,7 @@ def test_19_weekend_claim_after_r011_finalized(
     with_note = engine_instance.evaluate_claim(
         _base_claim(
             "C019C",
+            employee_id="E03",
             travel_start="2026-01-09",
             travel_end="2026-01-11",
             weekend_manager_note="Approved weekend production cutover support",
