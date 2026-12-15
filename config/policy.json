@@ -1,0 +1,97 @@
+{
+  "policy_version": "1.0",
+  "currency": "INR",
+  "rules": [
+    {
+      "id": "R001",
+      "name": "Meals",
+      "daily_limit": 800,
+      "conditions": [
+        "Meals up to ₹800 per day are eligible.",
+        "Above ₹800 requires manager approval.",
+        "Alcohol is not reimbursable."
+      ]
+    },
+    {
+      "id": "R002",
+      "name": "Cabs",
+      "conditions": [
+        "Official cab trips are reimbursable only after 9 PM or for airport trips.",
+        "Personal trips are not reimbursable."
+      ]
+    },
+    {
+      "id": "R003",
+      "name": "Hotels",
+      "nightly_limit": 4000,
+      "conditions": [
+        "Hotels up to ₹4,000 per night are eligible.",
+        "Above ₹4,000 per night requires prior manager approval."
+      ]
+    },
+    {
+      "id": "R004",
+      "name": "Train/Public Transport",
+      "conditions": [
+        "Official business travel is reimbursable with valid tickets or receipts.",
+        "Personal travel is not reimbursable."
+      ]
+    },
+    {
+      "id": "R005",
+      "name": "Duplicate Bills",
+      "conditions": [
+        "The same bill cannot be submitted more than once.",
+        "Use vendor, bill number, date and amount to confirm duplicates."
+      ]
+    },
+    {
+      "id": "R006",
+      "name": "Missing Documentation",
+      "conditions": [
+        "Missing or unclear receipts/details require more information.",
+        "Do not guess missing information."
+      ]
+    },
+    {
+      "id": "R007",
+      "name": "GST/Invoice",
+      "conditions": [
+        "Record GST details when available.",
+        "Missing GST alone does not mean rejection."
+      ]
+    },
+    {
+      "id": "R008",
+      "name": "Business Purpose",
+      "conditions": [
+        "Expenses must be related to official business."
+      ]
+    },
+    {
+      "id": "R009",
+      "name": "Travel Dates",
+      "conditions": [
+        "Expense dates should fall within the declared business travel period."
+      ]
+    },
+    {
+      "id": "R010",
+      "name": "Manager Approval",
+      "conditions": [
+        "Expenses requiring prior approval must have approval evidence before approval."
+      ]
+    }
+  ],
+  "decision_definitions": {
+    "APPROVE": "All applicable policy checks pass.",
+    "REJECT": "A clear non-reimbursable violation or confirmed duplicate exists.",
+    "NEEDS_MORE_INFO": "Required information or approval evidence is missing or unclear."
+  },
+  "implementation_notes": [
+    "Interpretation for this prototype: a meal above ₹800/day or hotel above ₹4,000/night without approval is NEEDS_MORE_INFO, not automatic rejection.",
+    "If valid approval is present, an over-limit meal/hotel may be approved subject to all other rules.",
+    "Missing GST alone does not trigger NEEDS_MORE_INFO.",
+    "Confirm these interpretations with the team before final submission."
+  ]
+}

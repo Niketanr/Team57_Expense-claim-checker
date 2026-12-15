@@ -1,0 +1,81 @@
+claim_id,actual_decision,actual_rule_id,predicted_decision,predicted_rule_id,predicted_reason,predicted_approved_amount
+CLM0001,APPROVE,R001,APPROVE,R001,Claim satisfies the prototype policy checks.,450.0
+CLM0002,REJECT,R002,REJECT,R002,Cab is neither after 9 PM nor an airport trip.,0.0
+CLM0003,APPROVE,R003,APPROVE,R003,Claim satisfies the prototype policy checks.,2800.0
+CLM0004,APPROVE,R004,APPROVE,R004,Claim satisfies the prototype policy checks.,600.0
+CLM0005,APPROVE,R008,APPROVE,R008,Claim satisfies the prototype policy checks.,500.0
+CLM0006,APPROVE,R001,APPROVE,R001,Claim satisfies the prototype policy checks.,650.0
+CLM0007,APPROVE,R002,APPROVE,R002,Claim satisfies the prototype policy checks.,450.0
+CLM0008,APPROVE,R003,APPROVE,R003,Claim satisfies the prototype policy checks.,3500.0
+CLM0009,APPROVE,R004,APPROVE,R004,Claim satisfies the prototype policy checks.,1200.0
+CLM0010,APPROVE,R008,APPROVE,R008,Claim satisfies the prototype policy checks.,900.0
+CLM0011,REJECT,R008,REJECT,R008,Expense is personal or lacks an official business purpose.,0.0
+CLM0012,REJECT,R002,REJECT,R002,Cab is neither after 9 PM nor an airport trip.,0.0
+CLM0013,REJECT,R008,REJECT,R008,Expense is personal or lacks an official business purpose.,0.0
+CLM0014,APPROVE,R004,APPROVE,R004,Claim satisfies the prototype policy checks.,1800.0
+CLM0015,APPROVE,R008,APPROVE,R008,Claim satisfies the prototype policy checks.,300.0
+CLM0016,NEEDS_MORE_INFO,R001,NEEDS_MORE_INFO,R001,Meal expense exceeds ₹800/day and approval evidence is missing.,
+CLM0017,NEEDS_MORE_INFO,R006,NEEDS_MORE_INFO,R006,Receipt is missing.,
+CLM0018,NEEDS_MORE_INFO,R003,NEEDS_MORE_INFO,R003,"Hotel expense exceeds ₹4,000/night and prior approval is missing.",
+CLM0019,NEEDS_MORE_INFO,R006,NEEDS_MORE_INFO,R006,Receipt is unclear or unreadable.,
+CLM0020,APPROVE,R008,APPROVE,R008,Claim satisfies the prototype policy checks.,500.0
+CLM0021,NEEDS_MORE_INFO,R001,NEEDS_MORE_INFO,R001,Meal expense exceeds ₹800/day and approval evidence is missing.,
+CLM0022,REJECT,R008,REJECT,R008,Expense is personal or lacks an official business purpose.,0.0
+CLM0023,NEEDS_MORE_INFO,R003,NEEDS_MORE_INFO,R003,"Hotel expense exceeds ₹4,000/night and prior approval is missing.",
+CLM0024,APPROVE,R004,APPROVE,R004,Claim satisfies the prototype policy checks.,1200.0
+CLM0025,APPROVE,R008,APPROVE,R008,Claim satisfies the prototype policy checks.,900.0
+CLM0026,REJECT,R008,REJECT,R008,Expense is personal or lacks an official business purpose.,0.0
+CLM0027,APPROVE,R002,APPROVE,R002,Claim satisfies the prototype policy checks.,700.0
+CLM0028,APPROVE,R003,APPROVE,R003,Claim satisfies the prototype policy checks.,2800.0
+CLM0029,NEEDS_MORE_INFO,R009,NEEDS_MORE_INFO,R009,Expense date falls outside the declared travel period.,
+CLM0030,APPROVE,R008,APPROVE,R008,Claim satisfies the prototype policy checks.,300.0
+CLM0031,APPROVE,R001,APPROVE,R001,Claim satisfies the prototype policy checks.,650.0
+CLM0032,REJECT,R005,REJECT,R005,Confirmed duplicate bill.,0.0
+CLM0033,REJECT,R008,REJECT,R008,Expense is personal or lacks an official business purpose.,0.0
+CLM0034,NEEDS_MORE_INFO,R006,NEEDS_MORE_INFO,R006,Receipt is missing.,
+CLM0035,APPROVE,R008,APPROVE,R008,Claim satisfies the prototype policy checks.,500.0
+CLM0036,APPROVE,R001,APPROVE,R001,Claim satisfies the prototype policy checks.,800.0
+CLM0037,REJECT,R002,REJECT,R002,Cab is neither after 9 PM nor an airport trip.,0.0
+CLM0038,NEEDS_MORE_INFO,R006,NEEDS_MORE_INFO,R006,Receipt is unclear or unreadable.,
+CLM0039,REJECT,R008,REJECT,R008,Expense is personal or lacks an official business purpose.,0.0
+CLM0040,APPROVE,R008,APPROVE,R008,Claim satisfies the prototype policy checks.,900.0
+CLM0041,NEEDS_MORE_INFO,R001,NEEDS_MORE_INFO,R001,Meal expense exceeds ₹800/day and approval evidence is missing.,
+CLM0042,APPROVE,R002,APPROVE,R002,Claim satisfies the prototype policy checks.,700.0
+CLM0043,NEEDS_MORE_INFO,R003,NEEDS_MORE_INFO,R003,"Hotel expense exceeds ₹4,000/night and prior approval is missing.",
+CLM0044,REJECT,R008,REJECT,R008,Expense is personal or lacks an official business purpose.,0.0
+CLM0045,APPROVE,R008,APPROVE,R008,Claim satisfies the prototype policy checks.,300.0
+CLM0046,REJECT,R001,REJECT,R001,Alcohol is not reimbursable.,0.0
+CLM0047,REJECT,R002,REJECT,R002,Cab is neither after 9 PM nor an airport trip.,0.0
+CLM0048,NEEDS_MORE_INFO,R003,NEEDS_MORE_INFO,R003,"Hotel expense exceeds ₹4,000/night and prior approval is missing.",
+CLM0049,APPROVE,R004,APPROVE,R004,Claim satisfies the prototype policy checks.,600.0
+CLM0050,APPROVE,R008,APPROVE,R008,Claim satisfies the prototype policy checks.,500.0
+CLM0051,NEEDS_MORE_INFO,R006,NEEDS_MORE_INFO,R006,Receipt is missing.,
+CLM0052,REJECT,R008,REJECT,R008,Expense is personal or lacks an official business purpose.,0.0
+CLM0053,APPROVE,R003,APPROVE,R003,Claim satisfies the prototype policy checks.,2800.0
+CLM0054,APPROVE,R004,APPROVE,R004,Claim satisfies the prototype policy checks.,1200.0
+CLM0055,REJECT,R008,REJECT,R008,Expense is personal or lacks an official business purpose.,0.0
+CLM0056,APPROVE,R001,APPROVE,R001,Claim satisfies the prototype policy checks.,650.0
+CLM0057,NEEDS_MORE_INFO,R006,NEEDS_MORE_INFO,R006,Receipt is unclear or unreadable.,
+CLM0058,NEEDS_MORE_INFO,R009,NEEDS_MORE_INFO,R009,Expense date falls outside the declared travel period.,
+CLM0059,APPROVE,R004,APPROVE,R004,Claim satisfies the prototype policy checks.,1800.0
+CLM0060,APPROVE,R008,APPROVE,R008,Claim satisfies the prototype policy checks.,300.0
+CLM0061,APPROVE,R001,APPROVE,R001,Claim satisfies the prototype policy checks.,800.0
+CLM0062,REJECT,R002,REJECT,R002,Cab is neither after 9 PM nor an airport trip.,0.0
+CLM0063,APPROVE,R003,APPROVE,R003,Claim satisfies the prototype policy checks.,4000.0
+CLM0064,APPROVE,R004,APPROVE,R004,Claim satisfies the prototype policy checks.,600.0
+CLM0065,REJECT,R008,REJECT,R008,Expense is personal or lacks an official business purpose.,0.0
+CLM0066,REJECT,R008,REJECT,R008,Expense is personal or lacks an official business purpose.,0.0
+CLM0067,REJECT,R002,REJECT,R002,Cab is neither after 9 PM nor an airport trip.,0.0
+CLM0068,NEEDS_MORE_INFO,R006,NEEDS_MORE_INFO,R006,Receipt is missing.,
+CLM0069,APPROVE,R004,APPROVE,R004,Claim satisfies the prototype policy checks.,1200.0
+CLM0070,APPROVE,R008,APPROVE,R008,Claim satisfies the prototype policy checks.,900.0
+CLM0071,NEEDS_MORE_INFO,R001,NEEDS_MORE_INFO,R001,Meal expense exceeds ₹800/day and approval evidence is missing.,
+CLM0072,APPROVE,R002,APPROVE,R002,Claim satisfies the prototype policy checks.,700.0
+CLM0073,NEEDS_MORE_INFO,R003,NEEDS_MORE_INFO,R003,"Hotel expense exceeds ₹4,000/night and prior approval is missing.",
+CLM0074,APPROVE,R004,APPROVE,R004,Claim satisfies the prototype policy checks.,1800.0
+CLM0075,APPROVE,R008,APPROVE,R008,Claim satisfies the prototype policy checks.,300.0
+CLM0076,NEEDS_MORE_INFO,R006,NEEDS_MORE_INFO,R006,Receipt is unclear or unreadable.,
+CLM0077,REJECT,R008,REJECT,R008,Expense is personal or lacks an official business purpose.,0.0
+CLM0078,REJECT,R008,REJECT,R008,Expense is personal or lacks an official business purpose.,0.0
+CLM0079,APPROVE,R004,APPROVE,R004,Claim satisfies the prototype policy checks.,600.0
+CLM0080,APPROVE,R008,APPROVE,R008,Claim satisfies the prototype policy checks.,500.0
